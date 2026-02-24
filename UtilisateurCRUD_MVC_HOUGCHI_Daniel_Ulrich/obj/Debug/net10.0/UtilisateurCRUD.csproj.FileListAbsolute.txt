@@ -1,0 +1,14 @@
+E:\Cous LiPRO\Projet Csharp\Exo4\UtilisateurCRUD\bin\Debug\net10.0\UtilisateurCRUD.exe
+E:\Cous LiPRO\Projet Csharp\Exo4\UtilisateurCRUD\bin\Debug\net10.0\UtilisateurCRUD.deps.json
+E:\Cous LiPRO\Projet Csharp\Exo4\UtilisateurCRUD\bin\Debug\net10.0\UtilisateurCRUD.runtimeconfig.json
+E:\Cous LiPRO\Projet Csharp\Exo4\UtilisateurCRUD\bin\Debug\net10.0\UtilisateurCRUD.dll
+E:\Cous LiPRO\Projet Csharp\Exo4\UtilisateurCRUD\bin\Debug\net10.0\UtilisateurCRUD.pdb
+E:\Cous LiPRO\Projet Csharp\Exo4\UtilisateurCRUD\obj\Debug\net10.0\UtilisateurCRUD.GeneratedMSBuildEditorConfig.editorconfig
+E:\Cous LiPRO\Projet Csharp\Exo4\UtilisateurCRUD\obj\Debug\net10.0\UtilisateurCRUD.AssemblyInfoInputs.cache
+E:\Cous LiPRO\Projet Csharp\Exo4\UtilisateurCRUD\obj\Debug\net10.0\UtilisateurCRUD.AssemblyInfo.cs
+E:\Cous LiPRO\Projet Csharp\Exo4\UtilisateurCRUD\obj\Debug\net10.0\UtilisateurCRUD.csproj.CoreCompileInputs.cache
+E:\Cous LiPRO\Projet Csharp\Exo4\UtilisateurCRUD\obj\Debug\net10.0\UtilisateurCRUD.dll
+E:\Cous LiPRO\Projet Csharp\Exo4\UtilisateurCRUD\obj\Debug\net10.0\refint\UtilisateurCRUD.dll
+E:\Cous LiPRO\Projet Csharp\Exo4\UtilisateurCRUD\obj\Debug\net10.0\UtilisateurCRUD.pdb
+E:\Cous LiPRO\Projet Csharp\Exo4\UtilisateurCRUD\obj\Debug\net10.0\UtilisateurCRUD.genruntimeconfig.cache
+E:\Cous LiPRO\Projet Csharp\Exo4\UtilisateurCRUD\obj\Debug\net10.0\ref\UtilisateurCRUD.dll
